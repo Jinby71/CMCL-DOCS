@@ -1,6 +1,6 @@
 # 许可证
 
-本站文档依照 MIT License 发布，CraftMC Launcher 启动器本体依照 GNU General Public License version 3（GPLv3）发布。两者的许可证相互独立。
+本站文档依照 MIT License 发布，CraftMC Launcher 依照 GNU General Public License version 3（GPLv3）发布。两者的许可证相互独立。
 
 ## 文档站
 
@@ -10,9 +10,9 @@
 - 再发布时须保留版权声明与许可证声明。
 - 按「现状」提供，不提供任何明示或暗示的担保。
 
-## 启动器本体
+## CraftMC Launcher
 
-CraftMC Launcher 启动器本身依据 GPLv3 协议开源，与本站文档所用的 MIT 协议无关。启动器的源码与许可证见其仓库 [CraftMC-Launcher](https://github.com/Jinby71/CraftMC-Launcher)。
+CraftMC Launcher 依据 GPLv3 协议开源，与本站文档所用的 MIT 协议无关。其源码与许可证见仓库 [CraftMC-Launcher](https://github.com/Jinby71/CraftMC-Launcher)。
 
 ## 第三方内容
 

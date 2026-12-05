@@ -66,7 +66,7 @@ export default defineConfig({
     ],
 
     footer: {
-      message: 'CraftMC Launcher 遵循 MIT 协议开源',
+      message: '本站文档遵循 MIT 协议开源，CraftMC Launcher 遵循 GPLv3',
       copyright: '© 2026 CraftMC Launcher 项目文档',
     },
 
