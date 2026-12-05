@@ -6,7 +6,7 @@ CraftMC Launcher 是一个非商业的 Minecraft Java 版离线启动器项目�
 
 - 当前版本：0.1.5-beta
 - 界面：WinUI 3 + .NET 8，仅支持 Windows x64
-- 开发起始：2026 年 3 月 2 日
+- 开发起始：2026 年 2 月 25 日（依据 [CraftMC-Launcher](https://github.com/Jinby71/CraftMC-Launcher) 仓库创建时间）
 - 当前为内测阶段，安装包仅通过内部渠道分发，本站不提供获取方式
 
 ## 内测群
@@ -14,6 +14,7 @@ CraftMC Launcher 是一个非商业的 Minecraft Java 版离线启动器项目�
 项目处于内测阶段，测试相关事宜可通过内测群交流：
 
 - 群号：1070816451
+- 建群日期：2026 年 3 月 2 日
 
 ## 文档说明
 

@@ -21,6 +21,10 @@ export default defineConfig({
   themeConfig: {
     search: false,
 
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/Jinby71/CraftMC-Launcher' },
+    ],
+
     nav: [
       { text: '简介', link: '/intro' },
       { text: '快速开始', link: '/getting-started' },
