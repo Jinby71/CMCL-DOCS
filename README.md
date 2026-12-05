@@ -40,7 +40,7 @@ npm run docs:preview
 ├── loaders.md                 模组加载器
 ├── faq.md                     常见问题
 ├── license.md                 许可证说明
-└── LICENSE                    GPLv3 全文
+└── LICENSE                    MIT 全文
 ```
 
 ## 部署
@@ -62,4 +62,4 @@ Pull Request 另由 `.github/workflows/ci.yml` 执行构建校验，用于拦截
 
 ## 许可证
 
-本项目依照 GNU General Public License version 3（GPLv3）发布，详见仓库根目录的 `LICENSE` 文件，或站内[许可证说明](license.md)。
+本项目依照 MIT License 发布，详见仓库根目录的 `LICENSE` 文件，或站内[许可证说明](license.md)。

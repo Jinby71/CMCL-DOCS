@@ -5,7 +5,6 @@ export default defineConfig({
   description: 'CraftMC Launcher 使用文档：功能说明、模组加载器与常见问题。',
   lang: 'zh-CN',
   lastUpdated: true,
-  appearance: false,
 
   head: [
     ['meta', { property: 'og:title', content: 'CraftMC Launcher 文档' }],
@@ -67,7 +66,7 @@ export default defineConfig({
     ],
 
     footer: {
-      message: 'CraftMC Launcher 遵循 GPLv3 协议开源',
+      message: 'CraftMC Launcher 遵循 MIT 协议开源',
       copyright: '© 2026 CraftMC Launcher 项目文档',
     },
 
@@ -76,5 +75,8 @@ export default defineConfig({
     lastUpdated: { text: '最后更新于' },
     returnToTopLabel: '回到顶部',
     sidebarMenuLabel: '菜单',
+    darkModeSwitchLabel: '主题',
+    lightModeSwitchTitle: '切换到浅色模式',
+    darkModeSwitchTitle: '切换到深色模式',
   },
 })
