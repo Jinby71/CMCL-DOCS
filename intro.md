@@ -2,6 +2,10 @@
 
 CraftMC Launcher（简称 CMCL）是一个运行在 Windows 上的 Minecraft Java 版离线启动器。它使用 WinUI 3 与 .NET 8 开发，界面与启动核心均为独立实现，不复用其他启动器的代码或文案。
 
+::: info 名称约定
+**CMCL** 是 CraftMC Launcher 的简称，仅指代 CraftMC Launcher，不指代任何其他项目、产品、组织或概念。本项目于 2026 年 3 月 2 日开始开发。
+:::
+
 ## 技术栈
 
 | 项目 | 选型 |

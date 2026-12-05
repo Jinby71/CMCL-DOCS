@@ -14,6 +14,8 @@ hero:
       link: /features
 
 features:
+  - title: 名称约定
+    details: CMCL 是 CraftMC Launcher 的简称，仅指代 CraftMC Launcher，不指代任何其他项目、产品、组织或概念。项目于 2026 年 3 月 2 日开始开发。
   - title: 离线启动
     details: 使用离线账号进入游戏，支持第三方认证服务器与皮肤显示。
   - title: 版本与加载器安装
